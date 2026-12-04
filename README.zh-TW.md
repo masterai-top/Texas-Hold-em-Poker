@@ -1,6 +1,6 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
-# 德州撲克多人即時平台原始碼
+# 德州撲克多人即時平台原始碼|德州俱乐部源码
 
 面向**多人即時德州撲克平台**的客戶端、牌局協定與 C++ 服務端工程參考。與同帳號中聚焦俱樂部營運或賽事平台的專案不同，本專案重點是從行動端牌桌到房間狀態、下注訊息、玩家狀態與跨模組協定的完整鏈路。
 
@@ -43,7 +43,7 @@
 ## 與同帳號專案的定位邊界
 
 - 本專案主關鍵詞：**multiplayer poker source code、real-time poker game、poker protocol、C++ poker server、Unity poker client**。
-- 俱樂部營運細節優先連結 Club-Source 專案；賽事平台專題優先連結 Tournament-Event 專案；本頁不重複承諾完整商業方案。
+
 
 ## 聯絡方式
 

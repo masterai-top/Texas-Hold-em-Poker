@@ -1,6 +1,6 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
-# 德州扑克多人实时游戏平台源码
+# 德州扑克多人实时游戏平台源码|德州俱乐部源码
 
 这是一套面向**多人实时德州扑克平台**的客户端、牌局协议与 C++ 服务端工程参考。与同账号中聚焦“俱乐部运营”或“赛事平台”的项目不同，本仓库重点展示从移动端牌桌到房间状态、下注消息、用户状态和跨模块协议的工程链路。
 
@@ -44,7 +44,7 @@
 
 - 本仓库主关键词：**multiplayer poker source code、real-time poker game、poker protocol、C++ poker server、Unity poker client**。
 - 俱乐部运营细节应优先链接 Club-Source 项目；赛事平台专题应优先链接 Tournament-Event 项目；完整商业方案不在本页重复承诺。
-- 不使用 hhpoker、wpk 等第三方品牌做比较性标题，避免品牌争议和关键词内耗。
+
 
 ## 开发与部署提醒
 
